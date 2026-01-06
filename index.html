@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио-Резюме | Александра</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Навигация -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">Александра Войченко </a>
+                <button class="menu-toggle" id="menuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="#about" class="nav-link">Обо мне</a></li>
+                    <li><a href="#experience" class="nav-link">Опыт</a></li>
+                    <li><a href="#education" class="nav-link">Образование</a></li>
+                    <li><a href="#skills" class="nav-link">Навыки</a></li>
+                    <li><a href="#projects" class="nav-link">Проекты</a></li>
+                    <li><a href="#contact" class="nav-link">Контакты</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Герой-секция -->
+    <header class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">Привет, я <span class="highlight">Александра</span></h1>
+                    <p class="hero-subtitle">Веб-разработчик / Дизайнер</p>
+                    <p class="hero-description">Создаю современные, адаптивные веб-приложения с акцентом на пользовательский опыт и производительность.</p>
+                    <div class="hero-buttons">
+                        <a href="#contact" class="btn btn-primary">Связаться со мной</a>
+                        <a href="#projects" class="btn btn-secondary">Мои работы</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <!-- Обо мне -->
+        <section id="about" class="section">
+            <div class="container">
+                <h2 class="section-title">Обо мне</h2>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p>Я веб-разработчик с опытом создания современных и адаптивных веб-приложений. Увлекаюсь новыми технологиями и постоянно совершенствую свои навыки.</p>
+                        <p>В работе ценю чистый код, внимание к деталям и ориентацию на результат. Стремлюсь создавать продукты, которые не только красиво выглядят, но и эффективно решают задачи пользователей.</p>
+                        <div class="personal-info">
+                            <div class="info-item">
+                                <i class="fas fa-calendar-alt"></i>
+                                <span>Возраст: <strong>21 год</strong></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <span>Город: <strong>Санкт-Петербург</strong></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email: <strong>[aleksandravoycenko@gmail.com]</strong></span>
+                            </div>
+                            <div class="info-item">
+                                <i class="fas fa-phone"></i>
+                                <span>Телефон: <strong>[+7 982 265 9530]</strong></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Опыт работы -->
+        <section id="experience" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Опыт работы</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2026 - настоящее время</div>
+                        <div class="timeline-content">
+                            <h3>Веб-разработчик</h3>
+                            <h4>Компания "ТехноСити"</h4>
+                            <p>Разработка и поддержка веб-приложений, создание адаптивных интерфейсов, оптимизация производительности.</p>
+                            <ul>
+                                <li>Создание SPA на React.js</li>
+                                <li>Интеграция с REST API</li>
+                                <li>Разработка мобильной версии сайтов</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2024 - 2025</div>
+                        <div class="timeline-content">
+                            <h3>Frontend-разработчик</h3>
+                            <h4>Студия "ВебДизайн"</h4>
+                            <p>Верстка адаптивных сайтов, создание интерактивных элементов, работа с командой дизайнеров.</p>
+                            <ul>
+                                <li>Верстка по макетам Figma</li>
+                                <li>Анимации на CSS/JS</li>
+                                <li>Кроссбраузерная разработка</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Образование -->
+        <section id="education" class="section">
+            <div class="container">
+                <h2 class="section-title">Образование</h2>
+                <div class="education-cards">
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-graduation-cap"></i>
+                        </div>
+                        <div class="edu-content">
+                            <h3>Бакалавр информационных технологий</h3>
+                            <h4>Университет: СПБГУПТД, 2022-2026</h4>
+                            <p>Специализация: Прикладная инфориматика в дизайне</p>
+                        </div>
+                    </div>
+                    <div class="education-card">
+                        <div class="edu-icon">
+                            <i class="fas fa-certificate"></i>
+                        </div>
+                        <div class="edu-content">
+                            <h3>Курсы по веб-разработке</h3>
+                            <h4>HTML Academy, Яндекс.Практикум, 2024-2025</h4>
+                            <p>Прошла несколько интенсивов по современной веб-разработке.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Навыки -->
+        <section id="skills" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Навыки</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h3><i class="fas fa-code"></i> Frontend</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span>HTML/CSS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>JavaScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>React</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>TypeScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 75%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="skill-category">
+                        <h3><i class="fas fa-server"></i> Backend & Tools</h3>
+                        <div class="skill-items">
+                            <div class="skill-item">
+                                <span>Node.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>Git</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>Figma</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span>Webpack</span>
+                                <div class="skill-bar">
+                                    <div class="skill-level" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Проекты -->
+        <section id="projects" class="section">
+            <div class="container">
+                <h2 class="section-title">Проекты</h2>
+                <div class="projects-filter">
+                    <button class="filter-btn active" data-filter="all">Все</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend</button>
+                    <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+                    <button class="filter-btn" data-filter="design">Дизайн</button>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card" data-category="frontend">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Интернет-магазин</h3>
+                            <p>Полнофункциональный интернет-магазин с корзиной товаров и системой фильтрации.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">HTML</span>
+                                <span class="tech-tag">CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <button class="project-btn">Подробнее</button>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="fullstack">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-tasks"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Task Manager</h3>
+                            <p>Приложение для управления задачами с авторизацией и возможностью командной работы.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <button class="project-btn">Подробнее</button>
+                        </div>
+                    </div>
+                    
+                    <div class="project-card" data-category="design">
+                        <div class="project-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-palette"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3>Дизайн-система</h3>
+                            <p>Комплексная дизайн-система для корпоративного приложения с компонентами UI.</p>
+                            <div class="project-tech">
+                                <span class="tech-tag">Figma</span>
+                                <span class="tech-tag">Storybook</span>
+                                <span class="tech-tag">CSS-in-JS</span>
+                            </div>
+                            <button class="project-btn">Подробнее</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Контакты и форма -->
+        <section id="contact" class="section bg-light">
+            <div class="container">
+                <h2 class="section-title">Связаться со мной</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <div>
+                                <h3>Email</h3>
+                                <p>aleksandravoycenko@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <div>
+                                <h3>Телефон</h3>
+                                <p> +7 982 265 9530</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div>
+                                <h3>Адрес</h3>
+                                <p>[Санкт-Петербург, ул.Ленинский объезд 98к5]</p>
+                            </div>
+                        </div>
+                        <div class="social-links">
+                            <a href="#" class="social-link"><i class="fab fa-github"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-telegram"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                            <a href="#" class="social-link"><i class="fab fa-vk"></i></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form">
+                        <h3>Форма обратной связи</h3>
+                        <form id="feedbackForm">
+                            <div class="form-group">
+                                <input type="text" id="name" placeholder="Ваше имя" required>
+                                <div class="error-message" id="nameError"></div>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" placeholder="Ваш email" required>
+                                <div class="error-message" id="emailError"></div>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" placeholder="Ваше сообщение" rows="4" required></textarea>
+                                <div class="error-message" id="messageError"></div>
+                            </div>
+                            <button type="submit" class="btn btn-primary">Отправить сообщение</button>
+                            <div class="form-success" id="formSuccess"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Подвал -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Александра</h3>
+                    <p>Веб-разработчик и дизайнер, создающий современные цифровые продукты.</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Реализованный JavaScript функционал:</h3>
+                    <ul>
+                        <li>Адаптивное меню для мобильных устройств</li>
+                        <li>Валидация формы обратной связи</li>
+                        <li>Фильтрация проектов по категориям</li>
+                        <li>Плавная прокрутка к якорям</li>
+                        <li>Интерактивные счетчики навыков</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3>Использование нейросети:</h3>
+                    <div class="ai-info">
+                        <div class="ai-badge">
+                            <i class="fas fa-robot"></i>
+                            <span>DeepSeek</span>
+                        </div>
+                        <p class="ai-time">Время работы: <strong>35 минут</strong></p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 Александра. Все права защищены.</p>
+                <p>Создано с помощью <i class="fas fa-heart"></i> и <i class="fas fa-robot"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
